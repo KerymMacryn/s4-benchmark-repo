@@ -1,0 +1,6 @@
+Python: 3.10
+numpy: placeholder
+scipy: placeholder
+matplotlib: placeholder
+platform: placeholder
+commit_hash: placeholder

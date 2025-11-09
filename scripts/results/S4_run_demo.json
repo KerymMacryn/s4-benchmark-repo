@@ -1,0 +1,15 @@
+{
+  "params": {
+    "example": "S4",
+    "Lmax": 40,
+    "runs": 10
+  },
+  "a_coeffs": {
+    "a0": null,
+    "a2": null,
+    "a4": null
+  },
+  "lambda1": null,
+  "windows": [],
+  "eigenvalues": []
+}

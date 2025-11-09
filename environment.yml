@@ -1,0 +1,17 @@
+name: s4-benchmark-env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - pytest
+  - scikit-sparse
+  - meshpy
+  - pyshtools
+  - numba
+  - scikit-learn
+  - notebook

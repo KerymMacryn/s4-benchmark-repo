@@ -1,0 +1,10 @@
+numpy
+scipy
+matplotlib
+pandas
+pytest
+scikit-sparse
+meshpy
+pyshtools
+numba
+scikit-learn
